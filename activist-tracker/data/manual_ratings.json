@@ -1,0 +1,104 @@
+{
+  "ratings": [
+    {
+      "code": "6814",
+      "date": "2026-02-10",
+      "analyst": "野村證券",
+      "rating": "買い",
+      "target_price": 9500,
+      "added_at": "2026-02-10T10:30:00",
+      "details": {
+        "previous_rating": "中立",
+        "previous_target": 7000,
+        "current_price": 7140,
+        "upside": 33.1,
+        "reason": "造船業再生政策の恩恵、舶用機器需要倍増見込み",
+        "key_points": [
+          "2035年までの建造量倍増で売上1.5倍を想定",
+          "次世代船舶向け高付加価値製品の投入",
+          "営業利益率15%達成の可能性"
+        ]
+      }
+    },
+    {
+      "code": "6751",
+      "date": "2026-02-09",
+      "analyst": "SMBC日興証券",
+      "rating": "中立",
+      "target_price": 1200,
+      "added_at": "2026-02-09T14:20:00",
+      "details": {
+        "previous_rating": "買い",
+        "previous_target": 1500,
+        "current_price": 1050,
+        "upside": 14.3,
+        "reason": "防衛関連受注の遅れ、利益率改善鈍化",
+        "key_points": [
+          "防衛予算執行の遅れで売上計上が後ズレ",
+          "競合環境の激化で利益率低下",
+          "目標株価を1,500円→1,200円に引き下げ"
+        ]
+      }
+    },
+    {
+      "code": "7203",
+      "date": "2026-02-08",
+      "analyst": "みずほ証券",
+      "rating": "買い",
+      "target_price": 3500,
+      "added_at": "2026-02-08T09:15:00",
+      "details": {
+        "previous_rating": "買い",
+        "previous_target": 3200,
+        "current_price": 2850,
+        "upside": 22.8,
+        "reason": "EV戦略の進展、北米販売の回復",
+        "key_points": [
+          "全固体電池の実用化が2027年に前倒し",
+          "北米市場でのシェア回復傾向",
+          "営業利益率10%超えを維持"
+        ]
+      }
+    },
+    {
+      "code": "6814",
+      "date": "2026-01-25",
+      "analyst": "大和証券",
+      "rating": "買い",
+      "target_price": 8800,
+      "added_at": "2026-01-25T11:00:00",
+      "details": {
+        "previous_rating": "買い",
+        "previous_target": 8000,
+        "current_price": 7140,
+        "upside": 23.2,
+        "reason": "Q3決算上振れ、通期業績予想の上方修正期待",
+        "key_points": [
+          "舶用事業の売上が前年比+21%の好調",
+          "プレジャーボート市場の拡大",
+          "自己資本比率62%の財務健全性"
+        ]
+      }
+    },
+    {
+      "code": "6016",
+      "date": "2026-01-20",
+      "analyst": "JPモルガン証券",
+      "rating": "買い",
+      "target_price": 18000,
+      "added_at": "2026-01-20T10:45:00",
+      "details": {
+        "previous_rating": "中立",
+        "previous_target": 14000,
+        "current_price": 14370,
+        "upside": 25.2,
+        "reason": "次世代燃料エンジンの受注拡大、3期連続最高益",
+        "key_points": [
+          "アンモニア燃料エンジンの量産開始",
+          "IMO環境規制対応で受注急増",
+          "営業利益率18%の高収益体質"
+        ]
+      }
+    }
+  ]
+}
