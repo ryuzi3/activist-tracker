@@ -1,0 +1,152 @@
+{
+  "updated_at": "2026-02-25T12:00:00",
+  "total_reports": 8,
+  "activists": [
+    {
+      "date": "2026-02-25",
+      "filer": "ストラテジック・キャピタル・パートナーズ",
+      "company": "",
+      "sec_code": "6814",
+      "doc_id": "S100XXXX",
+      "is_change": false,
+      "description": "大量保有報告書",
+      "details": {
+        "ownership_ratio": 5.12,
+        "previous_ratio": null,
+        "shares": 2450000,
+        "purpose": "純投資",
+        "voting_rights": 5.12,
+        "filing_reason": "株券等保有割合が5%を超えたため"
+      }
+    },
+    {
+      "date": "2026-02-24",
+      "filer": "バリュー・インベストメント・ファンド",
+      "company": "",
+      "sec_code": "6751",
+      "doc_id": "S100YYYY",
+      "is_change": true,
+      "description": "大量保有報告書（変更報告書）",
+      "details": {
+        "ownership_ratio": 7.89,
+        "previous_ratio": 6.23,
+        "change": "+1.66%",
+        "shares": 3200000,
+        "purpose": "重要提案行為",
+        "voting_rights": 7.89,
+        "filing_reason": "株券等保有割合が1%以上変動したため",
+        "notes": "経営陣との対話を通じた企業価値向上を目的とする"
+      }
+    },
+    {
+      "date": "2026-02-23",
+      "filer": "アクティビスト・ジャパン合同会社",
+      "company": "",
+      "sec_code": "7203",
+      "doc_id": "S100ZZZZ",
+      "is_change": false,
+      "description": "大量保有報告書",
+      "details": {
+        "ownership_ratio": 5.45,
+        "previous_ratio": null,
+        "shares": 18500000,
+        "purpose": "重要提案行為及び重要提案行為等",
+        "voting_rights": 5.45,
+        "filing_reason": "株券等保有割合が5%を超えたため",
+        "notes": "ROE向上、自己株式取得の提案を検討"
+      }
+    },
+    {
+      "date": "2026-02-22",
+      "filer": "オアシス・マネジメント",
+      "company": "",
+      "sec_code": "6495",
+      "doc_id": "S100AAAA",
+      "is_change": true,
+      "description": "大量保有報告書（変更報告書）",
+      "details": {
+        "ownership_ratio": 8.34,
+        "previous_ratio": 9.87,
+        "change": "-1.53%",
+        "shares": 1250000,
+        "purpose": "純投資",
+        "voting_rights": 8.34,
+        "filing_reason": "株券等保有割合が1%以上変動したため",
+        "notes": "一部売却"
+      }
+    },
+    {
+      "date": "2026-02-21",
+      "filer": "エリオット・マネジメント",
+      "company": "",
+      "sec_code": "6229",
+      "doc_id": "S100BBBB",
+      "is_change": false,
+      "description": "大量保有報告書",
+      "details": {
+        "ownership_ratio": 6.78,
+        "previous_ratio": null,
+        "shares": 890000,
+        "purpose": "重要提案行為",
+        "voting_rights": 6.78,
+        "filing_reason": "株券等保有割合が5%を超えたため",
+        "notes": "事業ポートフォリオの見直しを提案予定"
+      }
+    },
+    {
+      "date": "2026-02-20",
+      "filer": "村上ファンド",
+      "company": "",
+      "sec_code": "6496",
+      "doc_id": "S100CCCC",
+      "is_change": true,
+      "description": "大量保有報告書（変更報告書）",
+      "details": {
+        "ownership_ratio": 11.23,
+        "previous_ratio": 9.45,
+        "change": "+1.78%",
+        "shares": 1680000,
+        "purpose": "重要提案行為",
+        "voting_rights": 11.23,
+        "filing_reason": "株券等保有割合が1%以上変動したため",
+        "notes": "買い増し継続中"
+      }
+    },
+    {
+      "date": "2026-02-19",
+      "filer": "シティ・インデックス・イレブンス",
+      "company": "",
+      "sec_code": "6016",
+      "doc_id": "S100DDDD",
+      "is_change": false,
+      "description": "大量保有報告書",
+      "details": {
+        "ownership_ratio": 5.01,
+        "previous_ratio": null,
+        "shares": 2300000,
+        "purpose": "純投資",
+        "voting_rights": 5.01,
+        "filing_reason": "株券等保有割合が5%を超えたため"
+      }
+    },
+    {
+      "date": "2026-02-18",
+      "filer": "アクティビスト・ジャパン合同会社",
+      "company": "",
+      "sec_code": "6814",
+      "doc_id": "S100EEEE",
+      "is_change": true,
+      "description": "大量保有報告書（変更報告書）",
+      "details": {
+        "ownership_ratio": 9.12,
+        "previous_ratio": 7.89,
+        "change": "+1.23%",
+        "shares": 4360000,
+        "purpose": "重要提案行為",
+        "voting_rights": 9.12,
+        "filing_reason": "株券等保有割合が1%以上変動したため",
+        "notes": "船舶用電子機器市場の成長性を評価し買い増し"
+      }
+    }
+  ]
+}
